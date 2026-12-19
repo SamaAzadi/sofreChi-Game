@@ -142,18 +142,22 @@ dizi.onclick = function () {
 };
 
 zobale.onclick = function () {
-  if (!dooghIsUp) {
-    dizi1.style.display = "none";
-    dizi2.style.display = "none";
-    diziBardashteShode = false;
-    siniBardashteShode = false;
-    sini.className = "";
-    noonInSini = false;
-    diziInSini = false;
-    dizi3.style.display = "none";
-    noon1.style.display = "none";
-    food.style.display = "none";
-    auZobale.play();
+  dizi1.style.display = "none";
+  dizi2.style.display = "none";
+  diziBardashteShode = false;
+  siniBardashteShode = false;
+  sini.className = "";
+  noonInSini = false;
+  diziInSini = false;
+  dizi3.style.display = "none";
+  noon1.style.display = "none";
+  food.style.display = "none";
+  auZobale.play();
+  if (dooghIsUp) {
+    dooghIsUp = false;
+    doogh.style.display = "none";
+    livan1.style.display = "block";
+    fillDoogh();
   }
 };
 
@@ -205,6 +209,18 @@ sini.onclick = function () {
     }
   }
 };
+
+function backSini(){
+  if(noonInSini && siniBardashteShode){
+    siniBardashteShode = false;
+    sini.className = "noonOn";
+    noon1.style.display = "none";
+  }else if(diziInSini && siniBardashteShode){
+    siniBardashteShode = false;
+    sini.className = "diziOn";
+    dizi3.style.display = "none";
+  }
+}
 
 let timerDoogh;
 let timerFill;
@@ -322,6 +338,7 @@ oldMan.addEventListener("animationend", function (e) {
 });
 
 man.onclick = function () {
+  if (man.className === "manCame") return;
   if (food.style.display === "block" && man.className !== "manCame") {
     sefaresh.style.display = "none";
     food.style.display = "none";
@@ -335,6 +352,7 @@ man.onclick = function () {
     // moshtary2();
     manCoin.className = "coin1";
   }
+  backSini();
 };
 
 woman.onclick = function () {
@@ -357,7 +375,7 @@ woman.onclick = function () {
     livan1.style.display = "block";
     fillDoogh();
   } else {
-    return;
+    backSini();
   }
 
   if (
@@ -372,7 +390,7 @@ woman.onclick = function () {
 };
 
 oldWoman.onclick = function () {
-  if (woman.className === "oldWomanCame") return;
+  if (oldWoman.className === "oldWomanCame") return;
 
   const wantsDoogh = getComputedStyle(dooghOldWoman).display === "block";
 
@@ -387,7 +405,7 @@ oldWoman.onclick = function () {
     oldwomanCoin.className = "coin1";
     kamKardanClient();
   } else {
-    return;
+    backSini();
   }
 };
 
@@ -406,7 +424,7 @@ oldMan.onclick = function () {
     oldmanCoin.className = "coin1";
     kamKardanClient();
   } else {
-    return;
+    backSini();
   }
 };
 
@@ -417,29 +435,39 @@ function kamKardanClient() {
   }
 }
 
-manCoin.addEventListener("click",() => {
+manCoin.addEventListener("click", () => {
   moshtary2();
   addCoin(manCoin);
 });
 
-womanCoin.addEventListener("click",() => {
+womanCoin.addEventListener("click", () => {
   addCoin(womanCoin);
 });
 
-oldwomanCoin.addEventListener("click",() => {
+oldwomanCoin.addEventListener("click", () => {
   addCoin(oldwomanCoin);
 });
 
-oldmanCoin.addEventListener("click",() => {
+oldmanCoin.addEventListener("click", () => {
   addCoin(oldmanCoin);
 });
 
-function addCoin(coin){
+function addCoin(coin) {
   let tedad = Number(coinBox.innerText);
   if (coin.className == "coin1") {
     coinBox.innerText = tedad + 100;
-  }else if(coin.className == "coin2"){
+  } else if (coin.className == "coin2") {
     coinBox.innerText = tedad + 150;
   }
   coin.className = "";
+  if (Number(coinBox.innerText) >= 150) {
+    star1.style.display = "block";
+  }
+  if (Number(coinBox.innerText) >= 300) {
+    star2.style.display = "block";
+  }
+  if (Number(coinBox.innerText) >= 450) {
+    star3.style.display = "block";
+  }
 }
+
