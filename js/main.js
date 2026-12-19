@@ -5,88 +5,81 @@ if (sessionStorage.getItem("restart") === "yes") {
   sessionStorage.removeItem("restart");
 }
 
-auMain01.play()
+auMain01.play();
 
 playBtn.onclick = function () {
   menuPage.className = "hide";
   SelectLevel.className = "show";
-  auClick.play()
-}
+  auClick.play();
+};
 levelOne.onclick = function () {
-  auClick.play()
+  auClick.play();
   SelectLevel.className = "hide";
   levelOnePage.className = "show";
 
-
-
-  auMain02.play()
-  auMain01.pause()
+  auMain02.play();
+  auMain01.pause();
 
   fillDoogh();
   moshtary1();
-}
+};
 MenuTop.onclick = function () {
-  auClick.play()
+  auClick.play();
   levelOne.className = "hide";
   MenuSettings.className = "show";
   backMenuSettings.className = "show";
-}
+};
 closeMenuSettings.onclick = function () {
-  auClick.play()
+  auClick.play();
   levelOne.className = "show";
   MenuSettings.className = "hide";
   backMenuSettings.className = "hide";
-}
-
+};
 
 Settings.onclick = function () {
-  auClick.play()
+  auClick.play();
 
   levelOne.className = "hide";
   MenuSettings.className = "hide";
 
   backMenuSettings.className = "show";
   Settings01.className = "show";
-
-
-}
+};
 closeSettings01.onclick = function () {
-  auClick.play()
+  auClick.play();
   levelOne.className = "show";
   MenuSettings.className = "show";
 
   backMenuSettings.className = "show";
   Settings01.className = "hide";
-
-}
+};
 
 HomePage.onclick = function () {
-  auClick.play()
+  auClick.play();
   levelOne.className = "hide";
   MenuSettings.className = "hide";
   menuPage.className = "show";
-}
+};
 
 MenuLevelOnePage.onclick = function () {
-  auClick.play()
-  MenuLevelOnePage01.className = "show"
-  edame.className = "show"
-}
+  auClick.play();
+  MenuLevelOnePage01.className = "show";
+  edame.className = "show";
+};
 Restart.onclick = function () {
   auClick.play();
   sessionStorage.setItem("restart", "yes");
   location.reload();
 };
 Continued.onclick = function () {
-  auClick.play()
-  MenuLevelOnePage01.className = "hide"
-
-}
+  auClick.play();
+  MenuLevelOnePage01.className = "hide";
+};
 HomePage01.onclick = function () {
-  auClick.play()
-  MenuLevelOnePage01.className = "hide"
-  menuPage.className = "show"
-}
+  auClick.play();
+  MenuLevelOnePage01.className = "hide";
+  menuPage.className = "show";
+};
 close.onclick = function () {
   auClick.play();
 
@@ -99,7 +92,12 @@ let timerAmade;
 let timerSokhte;
 
 putDizi.onclick = function () {
-  if (!diziBardashteShode && !siniBardashteShode && !darhalPodkht && !dooghIsUp) {
+  if (
+    !diziBardashteShode &&
+    !siniBardashteShode &&
+    !darhalPodkht &&
+    !dooghIsUp
+  ) {
     auDizi1.play();
 
     clearTimeout(timerAmade);
@@ -121,7 +119,7 @@ putDizi.onclick = function () {
       }
     }, 18000);
   }
-}
+};
 
 dizi.onclick = function () {
   if (dizi.className === "amade" && !dooghIsUp) {
@@ -141,7 +139,7 @@ dizi.onclick = function () {
     dizi.className = "";
     move(dizi2);
   }
-}
+};
 
 zobale.onclick = function () {
   if (!dooghIsUp) {
@@ -157,7 +155,7 @@ zobale.onclick = function () {
     food.style.display = "none";
     auZobale.play();
   }
-}
+};
 
 let noonInSini = false;
 let diziInSini = false;
@@ -173,7 +171,7 @@ noon.onclick = function () {
       noonInSini = true;
     }
   }
-}
+};
 
 sini.onclick = function () {
   if (dizi1.style.display == "block") {
@@ -199,7 +197,6 @@ sini.onclick = function () {
         sini.className = "khali";
         move(noon1);
         siniBardashteShode = true;
-
       } else if (diziInSini) {
         sini.className = "khali";
         move(dizi3);
@@ -207,7 +204,7 @@ sini.onclick = function () {
       }
     }
   }
-}
+};
 
 let timerDoogh;
 let timerFill;
@@ -239,7 +236,7 @@ livan2.onclick = function () {
     livan2.style.display = "none";
     dooghIsUp = true;
   }
-}
+};
 
 function move(x) {
   x.style.display = "block";
@@ -275,13 +272,13 @@ man.addEventListener("animationend", function (e) {
   if (e.animationName === "moveMan") {
     sefaresh.style.display = "block";
     man.className = "happyMan";
-  }
-  else if (e.animationName === "manHappy") {
+  } else if (e.animationName === "manHappy") {
     man.className = "angryMan";
   } else if (e.animationName === "manAngry") {
     man.className = "manLeaves";
     sefaresh.style.display = "none";
     moshtary2();
+    kamKardanClient();
   }
 });
 
@@ -289,13 +286,12 @@ woman.addEventListener("animationend", function (e) {
   if (e.animationName === "moveWoman") {
     sefaresh1.style.display = "block";
     woman.className = "happyWoman";
-  }
-  else if (e.animationName === "womanHappy") {
+  } else if (e.animationName === "womanHappy") {
     woman.className = "angryWoman";
-  }
-  else if (e.animationName === "womanAngry") {
+  } else if (e.animationName === "womanAngry") {
     woman.className = "womanLeaves";
     sefaresh1.style.display = "none";
+    kamKardanClient();
   }
 });
 
@@ -303,13 +299,12 @@ oldWoman.addEventListener("animationend", function (e) {
   if (e.animationName === "moveOldWoman") {
     sefaresh2.style.display = "block";
     oldWoman.className = "happyOldWoman";
-  }
-  else if (e.animationName === "oldWomanHappy") {
+  } else if (e.animationName === "oldWomanHappy") {
     oldWoman.className = "angryOldWoman";
-  }
-  else if (e.animationName === "oldWomanAngry") {
+  } else if (e.animationName === "oldWomanAngry") {
     oldWoman.className = "oldWomanLeaves";
     sefaresh2.style.display = "none";
+    kamKardanClient();
   }
 });
 
@@ -317,12 +312,11 @@ oldMan.addEventListener("animationend", function (e) {
   if (e.animationName === "moveOldMan") {
     sefaresh3.style.display = "block";
     oldMan.className = "happyOldMan";
-  }
-  else if (e.animationName === "oldManHappy") {
+  } else if (e.animationName === "oldManHappy") {
     oldMan.className = "angryOldMan";
-  }
-  else if (e.animationName === "oldManAngry") {
+  } else if (e.animationName === "oldManAngry") {
     oldMan.className = "oldManLeaves";
+    kamKardanClient();
     sefaresh3.style.display = "none";
   }
 });
@@ -337,10 +331,11 @@ man.onclick = function () {
     diziInSini = false;
     sini.className = "";
     man.className = "manLeaves";
-    moshtary2();
+    kamKardanClient();
+    // moshtary2();
+    manCoin.className = "coin1";
   }
 };
-
 
 woman.onclick = function () {
   if (woman.className === "womanCame") return;
@@ -365,10 +360,14 @@ woman.onclick = function () {
     return;
   }
 
-  if (getComputedStyle(diziWoman).display === "none" &&
-      getComputedStyle(dooghWoman).display === "none") {
+  if (
+    getComputedStyle(diziWoman).display === "none" &&
+    getComputedStyle(dooghWoman).display === "none"
+  ) {
     sefaresh1.style.display = "none";
     woman.className = "womanLeaves";
+    womanCoin.className = "coin2";
+    kamKardanClient();
   }
 };
 
@@ -385,6 +384,8 @@ oldWoman.onclick = function () {
     fillDoogh();
     sefaresh2.style.display = "none";
     oldWoman.className = "oldWomanLeaves";
+    oldwomanCoin.className = "coin1";
+    kamKardanClient();
   } else {
     return;
   }
@@ -402,7 +403,43 @@ oldMan.onclick = function () {
     sini.className = "";
     diziOldMan.style.display = "none";
     oldMan.className = "oldManLeaves";
+    oldmanCoin.className = "coin1";
+    kamKardanClient();
   } else {
     return;
   }
 };
+
+function kamKardanClient() {
+  let tedad = Number(clientBox.innerText);
+  if (tedad > 0) {
+    clientBox.innerText = tedad - 1;
+  }
+}
+
+manCoin.addEventListener("click",() => {
+  moshtary2();
+  addCoin(manCoin);
+});
+
+womanCoin.addEventListener("click",() => {
+  addCoin(womanCoin);
+});
+
+oldwomanCoin.addEventListener("click",() => {
+  addCoin(oldwomanCoin);
+});
+
+oldmanCoin.addEventListener("click",() => {
+  addCoin(oldmanCoin);
+});
+
+function addCoin(coin){
+  let tedad = Number(coinBox.innerText);
+  if (coin.className == "coin1") {
+    coinBox.innerText = tedad + 100;
+  }else if(coin.className == "coin2"){
+    coinBox.innerText = tedad + 150;
+  }
+  coin.className = "";
+}

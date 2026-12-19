@@ -31,7 +31,7 @@ body {
   display: block;
 }
 
-#stage>#menuPage {
+#stage > #menuPage {
   background: url("../images/menu0.png") 50% no-repeat;
   background-size: 100%;
   position: relative;
@@ -41,7 +41,7 @@ body {
   left: 0;
 }
 
-#stage>#menuPage>#playBtn {
+#stage > #menuPage > #playBtn {
   background: url("../images/play.png") center / contain no-repeat;
   width: 60px;
   height: 60px;
@@ -56,7 +56,6 @@ body {
 }
 
 @keyframes moveUpDown {
-
   0%,
   100% {
     transform: translateY(0);
@@ -126,7 +125,7 @@ body {
   left: 630px;
 }
 
-#MenuLevelOnePage01>#HomePage01 {
+#MenuLevelOnePage01 > #HomePage01 {
   cursor: pointer;
   /* background: rgba(255, 0, 0, 0.712); */
   width: 330px;
@@ -240,7 +239,7 @@ body {
 } */
 
 /*      levelOne         */
-#stage>#levelOnePage {
+#stage > #levelOnePage {
   background: url("../images/bg1.png") 50% no-repeat;
   background-size: 100%;
   position: relative;
@@ -267,12 +266,12 @@ body {
   z-index: 10;
 }
 
-#stage>#levelOnePage>#zobale:hover {
+#stage > #levelOnePage > #zobale:hover {
   background: url("../images/Trash\ can.png") no-repeat;
   background-size: cover;
 }
 
-#stage>#levelOnePage>#zobale {
+#stage > #levelOnePage > #zobale {
   cursor: pointer;
   width: 126px;
   height: 125px;
@@ -281,7 +280,7 @@ body {
   left: 254px;
 }
 
-#stage>#levelOnePage>.star {
+#stage > #levelOnePage > .star {
   width: 32px;
   height: 30px;
   background: url("../images/star1.png") 50% no-repeat;
@@ -290,23 +289,23 @@ body {
   top: 45px;
 }
 
-#stage>#levelOnePage>#star1 {
+#stage > #levelOnePage > #star1 {
   right: 342px;
   display: none;
 }
 
-#stage>#levelOnePage>#star2 {
+#stage > #levelOnePage > #star2 {
   right: 292px;
   display: none;
 }
 
-#stage>#levelOnePage>#star3 {
+#stage > #levelOnePage > #star3 {
   right: 240px;
   display: none;
 }
 
-#stage>#levelOnePage>#clientBox,
-#stage>#levelOnePage>#coinBox {
+#stage > #levelOnePage > #clientBox,
+#stage > #levelOnePage > #coinBox {
   position: absolute;
   top: 45px;
   color: rgb(255, 238, 216);
@@ -314,17 +313,17 @@ body {
   font-size: 20px;
 }
 
-#stage>#levelOnePage>#coinBox {
+#stage > #levelOnePage > #coinBox {
   right: 480px;
 }
 
-#stage>#levelOnePage>#clientBox {
+#stage > #levelOnePage > #clientBox {
   left: 530px;
 }
 
 /*          dizi             */
 
-#stage>#levelOnePage>#putDizi {
+#stage > #levelOnePage > #putDizi {
   cursor: pointer;
   /* background: rgb(34, 255, 0); */
   width: 120px;
@@ -359,7 +358,6 @@ body {
 }
 
 @keyframes pokhtDizi {
-
   0%,
   50% {
     background-image: url(../images/Daisy/Dizi01.png);
@@ -401,7 +399,6 @@ body {
 }
 
 @keyframes diziAmade {
-
   0%,
   20%,
   40%,
@@ -421,7 +418,6 @@ body {
 }
 
 @keyframes diziSokhte {
-
   0%,
   60%,
   70% {
@@ -447,7 +443,7 @@ body {
 }
 
 /*          paech           */
-#stage>#levelOnePage>#parch {
+#stage > #levelOnePage > #parch {
   background: url("") 50% no-repeat;
   background-size: 100px;
   width: 150px;
@@ -457,18 +453,18 @@ body {
   left: 300px;
 }
 
-#stage>#levelOnePage>#parch>#parch1 {
+#stage > #levelOnePage > #parch > #parch1 {
   width: 70px;
   position: absolute;
   bottom: 0px;
   left: 10px;
 }
 
-#stage>#levelOnePage>#parch>#parch1.Up {
+#stage > #levelOnePage > #parch > #parch1.Up {
   animation: parchUp 2s ease-in-out forwards;
 }
 
-#stage>#levelOnePage>#parch.fill {
+#stage > #levelOnePage > #parch.fill {
   animation: parchUp2 3s ease-in-out 2;
 }
 
@@ -487,7 +483,6 @@ body {
 }
 
 @keyframes parchUp2 {
-
   0%,
   80% {
     background-image: url(../images/Pitcher/Pitcher06.png);
@@ -510,12 +505,12 @@ body {
   }
 }
 
-#stage>#levelOnePage>#parch>#livan2 {
+#stage > #levelOnePage > #parch > #livan2 {
   display: none;
 }
 
-#stage>#levelOnePage>#parch>#livan1,
-#stage>#levelOnePage>#parch>#livan2 {
+#stage > #levelOnePage > #parch > #livan1,
+#stage > #levelOnePage > #parch > #livan2 {
   /* display: none; */
   width: 30px;
   height: 42px;
@@ -525,7 +520,7 @@ body {
 }
 
 /*          sini             */
-#stage>#levelOnePage>#sini {
+#stage > #levelOnePage > #sini {
   cursor: pointer;
   width: 123px;
   height: 100px;
@@ -534,27 +529,27 @@ body {
   left: 707px;
 }
 
-#stage>#levelOnePage>#sini.khali {
+#stage > #levelOnePage > #sini.khali {
   background: url("../images/zirsini.png") no-repeat 50% 100%;
   background-size: 125px;
 }
 
-#stage>#levelOnePage>#sini.noonOn {
+#stage > #levelOnePage > #sini.noonOn {
   background: url("../images/noon.png") no-repeat 50% 100%;
   background-size: 125px;
 }
 
-#stage>#levelOnePage>#sini.diziOn {
+#stage > #levelOnePage > #sini.diziOn {
   background: url("../images/diziIn.png") no-repeat 50% 100%;
   background-size: 125px;
 }
 
-#stage>#levelOnePage>#sini.full {
+#stage > #levelOnePage > #sini.full {
   background: url("../images/food.png") no-repeat 50% 100%;
   background-size: 125px;
 }
 
-#stage>#levelOnePage>#noon {
+#stage > #levelOnePage > #noon {
   cursor: pointer;
   width: 100px;
   height: 70px;
@@ -594,10 +589,10 @@ body {
 }
 
 /*          client          */
-#stage>#levelOnePage>#man,
-#stage>#levelOnePage>#woman,
-#stage>#levelOnePage>#oldWoman, 
-#stage>#levelOnePage>#oldMan{
+#stage > #levelOnePage > #man,
+#stage > #levelOnePage > #woman,
+#stage > #levelOnePage > #oldWoman,
+#stage > #levelOnePage > #oldMan {
   background-size: 100px;
   width: 250px;
   height: 210px;
@@ -620,8 +615,8 @@ body {
   transition: 0.5s;
 }
 
-#stage>#levelOnePage>#oldWoman>#sefaresh2>#dooghOldWoman,
-#stage>#levelOnePage>#woman>#sefaresh1>#dooghWoman {
+#stage > #levelOnePage > #oldWoman > #sefaresh2 > #dooghOldWoman,
+#stage > #levelOnePage > #woman > #sefaresh1 > #dooghWoman {
   width: 25px;
   height: 35px;
   background: url("../images/dooghFull.png") no-repeat 50%;
@@ -631,26 +626,40 @@ body {
   display: block;
 }
 
-#stage>#levelOnePage>.coin1 {
+#stage > #levelOnePage > .coin1 {
   width: 25px;
   height: 30px;
-  border: 1px solid red;
+  /* border: 1px solid red; */
   background: url("../images/coin01.png") 50% no-repeat;
   background-size: cover;
+  z-index: 1000;
   position: absolute;
-  /* left: -50px; */
-  left: 850px;
-  bottom: 420px;
+  display: block;
 }
 
-#stage>#levelOnePage>.coin2 {
+#stage > #levelOnePage > .coin2 {
   width: 40px;
   height: 30px;
-  border: 1px solid red;
+  /* border: 1px solid red; */
   background: url("../images/coin02.png") 50% no-repeat;
   background-size: cover;
   position: absolute;
-  left: 850px;
+  z-index: 1000;
+}
+
+#stage > #levelOnePage > #manCoin,
+#stage > #levelOnePage > #oldmanCoin {
+  left: 950px;
+  bottom: 420px;
+}
+
+#stage > #levelOnePage > #womanCoin {
+  left: 690px;
+  bottom: 420px;
+}
+
+#stage > #levelOnePage > #oldwomanCoin {
+  left: 430px;
   bottom: 420px;
 }
 
@@ -663,8 +672,12 @@ body {
   background: rgb(59, 255, 59);
   /* border-radius: 50%; */
   transform-origin: bottom;
-  animation: timer 30s linear forwards, timerColor 30s linear forwards;
+  animation:
+    timer 30s linear forwards,
+    timerColor 30s linear forwards;
 }
+
+
 
 @keyframes timer {
   from {
@@ -677,7 +690,6 @@ body {
 }
 
 @keyframes timerColor {
-
   0%,
   50% {
     background: rgb(59, 255, 59);
@@ -695,14 +707,14 @@ body {
 }
 
 /*          man            */
-#stage>#levelOnePage>#man {
+#stage > #levelOnePage > #man {
   background: url("../images/man/man0.png") no-repeat 0% 100%;
   --stop-x: 940px;
   z-index: 5;
 }
 
-#stage>#levelOnePage>#oldMan>#sefaresh3>#diziOldMan,
-#stage>#levelOnePage>#man>#sefaresh>#diziMan {
+#stage > #levelOnePage > #oldMan > #sefaresh3 > #diziOldMan,
+#stage > #levelOnePage > #man > #sefaresh > #diziMan {
   /* border: 1px solid red; */
   width: 70px;
   height: 60px;
@@ -744,7 +756,6 @@ body {
   70%,
   90% {
     background-image: url(../images/man/man0bala.png);
-
   }
 
   20%,
@@ -779,7 +790,6 @@ body {
   70%,
   90% {
     background-image: url(../images/man/man0bala.png);
-
   }
 
   20%,
@@ -798,7 +808,6 @@ body {
 
   25% {
     background-image: url(../images/man/man02.png);
-
   }
 
   50%,
@@ -846,27 +855,27 @@ body {
 }
 
 /*     woman      */
-#stage>#levelOnePage>#woman {
+#stage > #levelOnePage > #woman {
   background: url("../images/wife/wife0.png") no-repeat 0% 100%;
   --stop-x: 680px;
   z-index: 4;
 }
 
-#stage>#levelOnePage>#woman.womanCame {
+#stage > #levelOnePage > #woman.womanCame {
   animation: moveWoman 6s linear forwards;
 }
 
-#stage>#levelOnePage>#woman.happyWoman {
+#stage > #levelOnePage > #woman.happyWoman {
   transform: translateX(var(--stop-x));
   animation: womanHappy 5s steps(1, end) 3;
 }
 
-#stage>#levelOnePage>#woman.angryWoman {
+#stage > #levelOnePage > #woman.angryWoman {
   transform: translateX(var(--stop-x));
   animation: womanAngry 15s steps(1, end) 1;
 }
 
-#stage>#levelOnePage>#woman.womanLeaves {
+#stage > #levelOnePage > #woman.womanLeaves {
   animation: moveOutWoman 13s linear forwards;
 }
 
@@ -890,7 +899,6 @@ body {
   80%,
   100% {
     background-image: url(../images/wife/wife0bala.png);
-
   }
 
   20%,
@@ -908,7 +916,6 @@ body {
 
   25% {
     background-image: url(../images/wife/wife02.png);
-
   }
 
   50%,
@@ -929,7 +936,6 @@ body {
   5%,
   30% {
     background-image: url(../images/wife/wife06.png);
-
   }
 
   15% {
@@ -989,7 +995,6 @@ body {
   60%,
   80% {
     background-image: url(../images/wife/wife0bala.png);
-
   }
 
   20%,
@@ -1006,7 +1011,7 @@ body {
   }
 }
 
-#stage>#levelOnePage>#woman>#sefaresh1>#diziWoman {
+#stage > #levelOnePage > #woman > #sefaresh1 > #diziWoman {
   width: 70px;
   height: 60px;
   background: url("../images/Daisy/fullFood.png") no-repeat 50%;
@@ -1017,32 +1022,32 @@ body {
   display: block;
 }
 
-#stage>#levelOnePage>#woman>#sefaresh1>#dooghWoman {
+#stage > #levelOnePage > #woman > #sefaresh1 > #dooghWoman {
   bottom: 50px;
 }
 
 /*        grandma         */
-#stage>#levelOnePage>#oldWoman {
+#stage > #levelOnePage > #oldWoman {
   background: url("../images/Oldwoman/Oldwoman0.png") no-repeat 0% 100%;
   --stop-x: 420px;
   z-index: 3;
 }
 
-#stage>#levelOnePage>#oldWoman.oldWomanCame {
+#stage > #levelOnePage > #oldWoman.oldWomanCame {
   animation: moveOldWoman 4s linear forwards;
 }
 
-#stage>#levelOnePage>#oldWoman.happyOldWoman {
+#stage > #levelOnePage > #oldWoman.happyOldWoman {
   transform: translateX(var(--stop-x));
   animation: oldWomanHappy 5s steps(1, end) 3;
 }
 
-#stage>#levelOnePage>#oldWoman.angryOldWoman {
+#stage > #levelOnePage > #oldWoman.angryOldWoman {
   transform: translateX(var(--stop-x));
   animation: oldWomanAngry 15s steps(1, end) 1;
 }
 
-#stage>#levelOnePage>#oldWoman.oldWomanLeaves {
+#stage > #levelOnePage > #oldWoman.oldWomanLeaves {
   animation: moveOutOldWoman 13s linear forwards;
 }
 
@@ -1066,7 +1071,6 @@ body {
   80%,
   100% {
     background-image: url(../images/Oldwoman/Oldwoman0bala.png);
-
   }
 
   20%,
@@ -1139,7 +1143,6 @@ body {
   60%,
   80% {
     background-image: url(../images/Oldwoman/Oldwoman0bala.png);
-
   }
 
   20%,
@@ -1156,39 +1159,39 @@ body {
   }
 }
 
-#stage>#levelOnePage>#oldWoman>#sefaresh2>#dooghOldWoman{
+#stage > #levelOnePage > #oldWoman > #sefaresh2 > #dooghOldWoman {
   bottom: 85px;
 }
 
 /*        oldMan        */
-#stage>#levelOnePage>#oldMan {
+#stage > #levelOnePage > #oldMan {
   background: url("../images/man2/man01.png") no-repeat 0% 100%;
   --stop-x: 940px;
   z-index: 2;
   /* left: 150px; */
 }
 
-#stage>#levelOnePage>#oldMan.oldManCame {
+#stage > #levelOnePage > #oldMan.oldManCame {
   animation: moveOldMan 8s linear forwards;
 }
 
-#stage>#levelOnePage>#oldMan.happyOldMan {
+#stage > #levelOnePage > #oldMan.happyOldMan {
   transform: translateX(var(--stop-x));
   animation: oldManHappy 5s steps(1, end) 3;
 }
 
-#stage>#levelOnePage>#oldMan.angryOldMan {
+#stage > #levelOnePage > #oldMan.angryOldMan {
   transform: translateX(var(--stop-x));
   animation: oldManAngry 15s steps(1, end) 1;
 }
 
-#stage>#levelOnePage>#oldMan.oldManLeaves {
+#stage > #levelOnePage > #oldMan.oldManLeaves {
   animation: moveOutOldMan 10s linear forwards;
 }
 
-#stage>#levelOnePage>#oldMan.happyOldMan,
-#stage>#levelOnePage>#oldMan.angryOldMan,
-#stage>#levelOnePage>#oldMan.oldManLeaves {
+#stage > #levelOnePage > #oldMan.happyOldMan,
+#stage > #levelOnePage > #oldMan.angryOldMan,
+#stage > #levelOnePage > #oldMan.oldManLeaves {
   z-index: 6;
 }
 
@@ -1211,7 +1214,6 @@ body {
   70%,
   90% {
     background-image: url(../images/man2/man0bala.png);
-
   }
 
   20%,
@@ -1230,7 +1232,6 @@ body {
 
   25% {
     background-image: url(../images/man2/man02.png);
-
   }
 
   50%,
@@ -1294,7 +1295,7 @@ body {
   20%,
   40%,
   60%,
-  80%{
+  80% {
     background-image: url(../images/man2/man0paeen.png);
   }
 
