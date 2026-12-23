@@ -124,7 +124,15 @@ body {
   top: 330px;
   left: 630px;
 }
-
+#closeLevelOnePage {
+  cursor: pointer;
+  /* background: rgba(0, 38, 255, 0.712); */
+  width: 90px;
+  height: 80px;
+  position: absolute;
+  top: 48px;
+  right: 325px;
+}
 #MenuLevelOnePage01 > #HomePage01 {
   cursor: pointer;
   /* background: rgba(255, 0, 0, 0.712); */
@@ -133,16 +141,6 @@ body {
   position: absolute;
   top: 460px;
   left: 620px;
-}
-
-#close {
-  cursor: pointer;
-  /* background: rgba(0, 38, 255, 0.712); */
-  width: 90px;
-  height: 80px;
-  position: absolute;
-  top: 48px;
-  right: 325px;
 }
 
 #MenuTop {
@@ -676,8 +674,6 @@ body {
     timer 30s linear forwards,
     timerColor 30s linear forwards;
 }
-
-
 
 @keyframes timer {
   from {

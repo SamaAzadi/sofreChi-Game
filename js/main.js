@@ -1,11 +1,10 @@
-if (sessionStorage.getItem("restart") === "yes") {
-  menuPage.className = "hide";
-  SelectLevel.className = "hide";
-  levelOnePage.className = "show";
-  sessionStorage.removeItem("restart");
-}
-
 auMain01.play();
+// vidStart.play();
+
+// setTimeout(() => {
+//   console.log('Video finished!');
+//   vidStart.className = 'hide';
+// }, 3000);
 
 playBtn.onclick = function () {
   menuPage.className = "hide";
@@ -59,6 +58,7 @@ HomePage.onclick = function () {
   levelOne.className = "hide";
   MenuSettings.className = "hide";
   menuPage.className = "show";
+  backMenuSettings.className = "hide";
 };
 
 MenuLevelOnePage.onclick = function () {
@@ -66,10 +66,46 @@ MenuLevelOnePage.onclick = function () {
   MenuLevelOnePage01.className = "show";
   edame.className = "show";
 };
+function resetGame() {
+  auMain02.pause();
+  auMain02.currentTime = 0;
+  auMain02.play();
+  clearTimeout(timerDoogh);
+  fillDoogh();
+  parch.className = "";
+
+  parch.style.display = "fill";
+  parch1.style.display = "";
+
+  livan1.style.display = "none";
+  livan1.className = "";
+
+  clearTimeout(timerFill);
+  clearTimeout(timerAmade);
+  clearTimeout(timerSokhte);
+  moshtary1();
+
+  man.style.display = "none";
+  man.className = "";
+  woman.style.display = "none";
+  woman.className = "";
+  oldWoman.style.display = "none";
+  oldWoman.className = "";
+  oldMan.style.display = "none";
+  oldMan.className = "";
+  food.style.display = "none";
+  siniBardashteShode = false;
+  noonInSini = false;
+  diziInSini = false;
+  sini.className = "";
+  dizi.style.display = "none";
+  diziBardashteShode = false;
+  darhalPodkht = false;
+}
 Restart.onclick = function () {
   auClick.play();
-  sessionStorage.setItem("restart", "yes");
-  location.reload();
+  resetGame();
+  MenuLevelOnePage01.className = "hide";
 };
 Continued.onclick = function () {
   auClick.play();
@@ -80,11 +116,10 @@ HomePage01.onclick = function () {
   MenuLevelOnePage01.className = "hide";
   menuPage.className = "show";
 };
-close.onclick = function () {
+closeLevelOnePage.onclick = function () {
   auClick.play();
 
   MenuLevelOnePage01.className = "hide";
-  levelOnePage.className = "show";
 };
 let diziBardashteShode = false;
 let darhalPodkht = false;
@@ -417,28 +452,28 @@ function kamKardanClient() {
   }
 }
 
-manCoin.addEventListener("click",() => {
+manCoin.addEventListener("click", () => {
   moshtary2();
   addCoin(manCoin);
 });
 
-womanCoin.addEventListener("click",() => {
+womanCoin.addEventListener("click", () => {
   addCoin(womanCoin);
 });
 
-oldwomanCoin.addEventListener("click",() => {
+oldwomanCoin.addEventListener("click", () => {
   addCoin(oldwomanCoin);
 });
 
-oldmanCoin.addEventListener("click",() => {
+oldmanCoin.addEventListener("click", () => {
   addCoin(oldmanCoin);
 });
 
-function addCoin(coin){
+function addCoin(coin) {
   let tedad = Number(coinBox.innerText);
   if (coin.className == "coin1") {
     coinBox.innerText = tedad + 100;
-  }else if(coin.className == "coin2"){
+  } else if (coin.className == "coin2") {
     coinBox.innerText = tedad + 150;
   }
   coin.className = "";
