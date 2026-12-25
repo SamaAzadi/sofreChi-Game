@@ -102,7 +102,7 @@ body {
   height: 100%;
   top: 0;
   left: 0;
-  z-index: 10;
+  z-index: 3000;
 }
 
 #Continued {
@@ -214,6 +214,123 @@ body {
   left: 580px;
 }
 
+#end {
+  width: 60%;
+  height: 80%;
+  z-index: 2000;
+  /* border: 1px solid red; */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -45%);
+  /* display: none; */
+  transition: 0.7s;
+}
+#end__background {
+  background: url("../images/akhar.png") no-repeat center center;
+  background-size: contain;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  /* border: 1px solid rgb(0, 195, 255); */
+}
+#end__background_money {
+  width: 70px;
+  height: 30px;
+  /* background: red; */
+  position: absolute;
+  bottom: 270px;
+  right: 190px;
+}
+#end__background-totalMoney {
+  width: 50px;
+  height: 40px;
+  /* background: red; */
+  position: absolute;
+  bottom: 90px;
+  left: 170px;
+}
+#end__background_money,
+#end__background_satisfied,
+#end__background_dissatisfied,
+#end__background-totalMoney {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  white-space: nowrap;
+}
+#end__background_satisfied {
+  width: 80px;
+  height: 40px;
+  /* background: red; */
+  position: absolute;
+  bottom: 260px;
+  left: 160px;
+}
+#end__background_dissatisfied {
+  width: 80px;
+  height: 40px;
+  /* background: rgba(0, 255, 0, 0.548); */
+  position: absolute;
+  bottom: 220px;
+  left: 160px;
+}
+#end__background-1star {
+  width: 160px;
+  height: 160px;
+  /* border: 1px solid red; */
+  position: absolute;
+  top: 35px;
+  left: 230px;
+  background: url(../images/star1.png) 50% 50% no-repeat;
+  background-size: contain;
+  transform: rotate(13deg);
+}
+#end__background-2star {
+  width: 180px;
+  height: 190px;
+  /* border: 1px solid red; */
+  position: absolute;
+  top: 0;
+  right: 370px;
+  background: url(../images/star1.png) 50% 50% no-repeat;
+  background-size: contain;
+  transform: rotate(11deg);
+}
+#end__background-3star {
+  width: 160px;
+  height: 160px;
+  /* border: 1px solid red; */
+  position: absolute;
+  top: 35px;
+  right: 230px;
+  background: url(../images/star1.png) 50% 50% no-repeat;
+  background-size: contain;
+  transform: rotate(12deg);
+}
+.status {
+  display: none;
+}
+#end__background_return {
+  width: 60px;
+  height: 60px;
+  /* background: rgba(255, 0, 0, 0.507); */
+  position: absolute;
+  bottom: 10px;
+  right: 120px;
+}
+#end__background_HomePage {
+  width: 60px;
+  height: 60px;
+  /* background: rgba(255, 0, 0, 0.507); */
+  position: absolute;
+  bottom: 10px;
+  right: 200px;
+}
 /*
 
 

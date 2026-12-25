@@ -15,6 +15,7 @@ levelOne.onclick = function () {
   auClick.play();
   SelectLevel.className = "hide";
   levelOnePage.className = "show";
+  end.className = "hide";
 
   auMain02.play();
   auMain01.pause();
@@ -121,6 +122,27 @@ closeLevelOnePage.onclick = function () {
 
   MenuLevelOnePage01.className = "hide";
 };
+
+end__background_return.addEventListener("click", () => {
+  auClick.play();
+  end.className = "hide";
+  SelectLevel.className = "show";
+});
+end__background_HomePage.addEventListener("click", () => {
+  auClick.play();
+  end.className = "hide";
+  menuPage.className = "show";
+});
+let satisfiedCount = 0;
+let dissatisfiedCount = 0;
+function customerSatisfied() {
+  satisfiedCount++;
+}
+
+function customerDissatisfied() {
+  dissatisfiedCount++;
+  console.log("مشتری ناراضی:", dissatisfiedCount);
+}
 let diziBardashteShode = false;
 let darhalPodkht = false;
 let timerAmade;
@@ -314,6 +336,7 @@ man.addEventListener("animationend", function (e) {
     sefaresh.style.display = "none";
     moshtary2();
     kamKardanClient();
+    customerDissatisfied();
   }
 });
 
@@ -327,6 +350,7 @@ woman.addEventListener("animationend", function (e) {
     woman.className = "womanLeaves";
     sefaresh1.style.display = "none";
     kamKardanClient();
+    customerDissatisfied();
   }
 });
 
@@ -340,6 +364,7 @@ oldWoman.addEventListener("animationend", function (e) {
     oldWoman.className = "oldWomanLeaves";
     sefaresh2.style.display = "none";
     kamKardanClient();
+    customerDissatisfied();
   }
 });
 
@@ -353,6 +378,7 @@ oldMan.addEventListener("animationend", function (e) {
     oldMan.className = "oldManLeaves";
     kamKardanClient();
     sefaresh3.style.display = "none";
+    customerDissatisfied();
   }
 });
 
@@ -360,6 +386,7 @@ man.onclick = function () {
   if (food.style.display === "block" && man.className !== "manCame") {
     sefaresh.style.display = "none";
     food.style.display = "none";
+    customerSatisfied();
 
     siniBardashteShode = false;
     noonInSini = false;
@@ -403,6 +430,7 @@ woman.onclick = function () {
     woman.className = "womanLeaves";
     womanCoin.className = "coin2";
     kamKardanClient();
+    customerSatisfied();
   }
 };
 
@@ -414,6 +442,7 @@ oldWoman.onclick = function () {
   if (doogh.style.display === "block" && wantsDoogh) {
     doogh.style.display = "none";
     dooghOldWoman.style.display = "none";
+    customerSatisfied();
     dooghIsUp = false;
     livan1.style.display = "block";
     fillDoogh();
@@ -430,6 +459,7 @@ oldMan.onclick = function () {
   if (oldMan.className === "oldManCame") return;
   const wantsDizi = getComputedStyle(diziOldMan).display === "block";
   if (food.style.display === "block" && wantsDizi) {
+    customerSatisfied();
     sefaresh3.style.display = "none";
     food.style.display = "none";
     siniBardashteShode = false;
@@ -444,12 +474,22 @@ oldMan.onclick = function () {
     return;
   }
 };
-
+function showFinalResult() {
+  console.log("راضی:", satisfiedCount);
+  console.log("ناراضی:", dissatisfiedCount);
+  end__background_satisfied.innerText = satisfiedCount;
+  end__background_dissatisfied.innerText = dissatisfiedCount;
+}
 function kamKardanClient() {
   let tedad = Number(clientBox.innerText);
   if (tedad > 0) {
     clientBox.innerText = tedad - 1;
   }
+  if (Number(clientBox.innerText) === 0) {
+    showFinalResult();
+    end.className = "show";
+  }
+  end__background_money.innerText = coinBox.innerText;
 }
 
 manCoin.addEventListener("click", () => {
